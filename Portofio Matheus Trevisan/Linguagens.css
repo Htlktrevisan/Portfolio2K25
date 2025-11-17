@@ -1,0 +1,528 @@
+/* ===============================================
+PARTE 1: SEU 'Linguagens.css' ORIGINAL (GIF/TOPO)
+===============================================
+*/
+*{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    font-weight: 100;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(to right, #121520, rgb(30, 33, 43), #121520);
+    overflow-x: hidden;
+}
+
+
+.barra-superior nav{
+    display: flex;
+    width: 100%;
+    padding: 10px 4%;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #12141d;
+    box-shadow: 0 0.4em 0.6em rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    z-index: 1100;
+    opacity: 0.3;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.matheus{
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 34px;
+}
+
+.euuu{
+    /* border: solid 2px red; */ /* Seu comentário original */
+    margin-top: -10;
+    display: flex;
+}
+
+.barra-superior nav:hover{
+    opacity: 1;
+}
+
+.Titulo-portfolio{
+    width: 7%;
+}
+
+.Separacao-botoes{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+    padding: 0;
+    margin: 0; 
+}
+
+.Separacao-botoes li{
+    display: flex;
+    align-items: center;
+}
+
+.nav-button { 
+    background: none;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-size: 1em;
+    font-weight: 400;
+    cursor: pointer;
+    padding: 10px 5px; 
+    position: relative;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    overflow: hidden; 
+}
+
+
+.nav-button:hover{
+    text-decoration: none; 
+}
+
+
+.nav-button::after {
+    content: '';
+    position: absolute;
+    bottom: 5px; 
+    right: 0; 
+    width: 0;
+    height: 2px; 
+    transition: width 0.3s ease-in-out; 
+}
+
+.nav-button:hover::after {
+    width: 100%; 
+    left: 0;
+    right: auto;
+}
+
+.Materias{
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: -15px;
+}
+
+.lista-materias{
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    pointer-events: none;
+
+    position: absolute;
+    top: calc(100% - 15px);
+    right: 0;
+    background-color: #282a36;
+    border-radius: 5px;
+    padding: 10px 0;
+    list-style: none;
+    box-shadow: 0 0.5em 0.8em rgba(0, 0, 0, 0.4);
+    z-index: 1200;
+    min-width: 160px;
+
+    transition: opacity 0.3s ease-out, transform 0.3s ease-out, visibility 0s linear 0.3s;
+}
+
+
+.lista-materias li{
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1em;
+    white-space: nowrap;
+
+    opacity: 0;
+    transform: translateY(-5px); 
+
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lista-materias li:hover{
+    background-color: #44475a;
+}
+
+.Materias:hover .lista-materias li {
+    opacity: 1;
+    transform: translateY(0);
+
+    transition-property: opacity, transform;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-out;
+}
+
+.Materias:hover .lista-materias{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+    transition: opacity 0.3s ease-out, transform 0.3s ease-out, visibility 0s linear 0s;
+}
+
+.Materias:hover .lista-materias li:nth-child(1) {
+    transition-delay: 0.05s;
+}
+.Materias:hover .lista-materias li:nth-child(2) {
+    transition-delay: 0.1s;
+}
+.Materias:hover .lista-materias li:nth-child(3) {
+    transition-delay: 0.15s;
+}
+.Materias:hover .lista-materias li:nth-child(4) {
+    transition-delay: 0.2s;
+}
+.Materias:hover .lista-materias li:nth-child(5) {
+    transition-delay: 0.25s;
+}
+
+.lista-materias li.tem-submenu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    cursor: pointer;
+}
+
+.seta-submenu {
+    margin-left: 10px; 
+    font-size: 0.8em;
+    line-height: 1;
+}
+
+/* Estilos específicos da página principal de Linguagens */
+.imagemDeLinguagens {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.5s ease;
+}
+
+/* Adicionando a classe 'imagemContainer' que faltava no seu CSS */
+.imagemContainer {
+    position: relative;
+    width: 100%;
+    height: 680px;
+    overflow: hidden;
+}
+ 
+.imagemContainer:hover .imagemDeLinguagens {
+    opacity: 0.4;
+}
+ 
+/* .trimestres foi removido, então este CSS não é mais usado */
+
+@keyframes subirImagem {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-150px);
+        opacity: 0;
+    }
+}
+
+.tituloDeLinguagens {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 64px;
+    font-family: "Questrial", sans-serif;
+    z-index: 2;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+ 
+    border-bottom: 3px solid white; 
+    padding-bottom: 10px; 
+}
+ 
+.imagemContainer:hover .tituloDeLinguagens {
+    opacity: 1;
+}
+
+/* ===============================================
+PARTE 2: SEU 'linguagens1.css' (CARDS/MODAIS)
+===============================================
+*/
+
+.atividades {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    /* margin-top: 7%; (Removido para ser controlado pela .trimester-section) */
+}
+ 
+.card {
+    width: 30%;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+ 
+.ImagensDaAtividade {
+    width: 100%;
+    opacity: 50%;
+    transition: all 0.3s ease;
+    display: block;
+    border-radius: 8px 8px 0 0;
+}
+ 
+.card:hover .ImagensDaAtividade {
+    transform: scale(1.05);
+    opacity: 100%;
+}
+ 
+.info-borda {
+    background-color: #1e1e2f;
+    border-top: 3px solid#C7CFD9;
+    border-radius: 0 0 12px 12px;
+    margin-top: 0;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.4s ease;
+    font-family: sans-serif;
+}
+ 
+.card:hover .info-borda {
+    opacity: 1;
+    transform: translateY(0);
+}
+ 
+.info-borda .data {
+    color: white;
+    font-size: 14px;
+    font-family: "Questrial", serif;
+}
+ 
+.info-borda button {
+    background-color:#AEB5BF;
+    color: white;
+    border: none;
+    padding: 6px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+ 
+.info-borda button:hover {
+    background-color: #C7CFD9;
+}
+ 
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    font-family: "Questrial", serif;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 40px 0;
+}
+ 
+.modal-content {
+    background-color: #1e1e2f;
+    margin: auto;
+    margin-top: 10%; /* <<< POSIÇÃO CORRETA DO MODAL */
+    padding: 20px;
+    border-radius: 12px;
+    width: 85%;
+    max-width: 1000px;
+    color: white;
+    position: relative;
+    font-family: "Questrial", serif;
+}
+ 
+.fechar {
+    position: absolute;
+    top: 16px;
+    right: 24px;
+    font-size: 30px;
+    color: #C7CFD9;
+    cursor: pointer;
+}
+
+/* LAYOUT CORRETO "ENCOLHIDO" */
+.modal-body {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px;
+}
+
+.modal-video {
+    flex-shrink: 0; 
+}
+
+.modal-video video, 
+.modal-video iframe {
+    border-radius: 10px;
+}
+
+.modal-texto {
+    flex: 1; 
+    min-width: 300px; 
+}
+
+/* TÍTULO DO MODAL (SEM A LINHA) */
+.modal-texto h2 {
+    color: #C7CFD9;
+    margin-bottom: 10px;
+    font-family: "Questrial", serif;
+    font-size: 2.2rem;
+    font-weight: 500;
+}
+ 
+.modal-texto p {
+    margin-bottom: 10px;
+}
+ 
+.modal-texto ul {
+    padding-left: 18px;
+    margin-bottom: 10px;
+}
+ 
+.modal-data {
+    color: #8a8a8a;
+    display: block;
+    margin-bottom: 20px;
+}
+ 
+.modal-botoes a {
+    background-color: #222625;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-right: 10px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+ 
+.modal-botoes a:hover {
+    background-color: #C7CFD9;
+}
+
+/* ===============================================
+PARTE 3: NOVOS ESTILOS (SETA & SEÇÕES)
+===============================================
+*/
+
+/* ESTILO DA SETA PARA ROLAR */
+.scroll-arrow {
+    position: absolute;
+    bottom: 30px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    z-index: 5; 
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.scroll-arrow:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateX(-50%) scale(1.1);
+}
+
+.scroll-arrow svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* ESTILO DAS SEÇÕES DOS TRIMESTRES */
+.trimester-section {
+    padding: 100px 40px 60px 40px; 
+    min-height: 100vh;
+    background-color: #121520;
+    border-top: 1px solid #282a36; 
+    
+    /* CSS PARA A ANIMAÇÃO 'SUMIR' E 'APARECER' */
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+/* FUNDO ALTERNADO */
+.trimester-section:nth-child(even) {
+    background-color: #1a1d29;
+}
+
+
+/* CLASSE QUE O SEU JS ORIGINAL ADICIONA (PARA ANIMAÇÃO) */
+.trimester-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* TÍTULO (H2) DOS TRIMESTRES (COM A LINHA)
+   O seletor '>' garante que SÓ o h2 "1º trimestre"
+   seja alterado, e NÃO o h2 do modal.
+*/
+.trimester-section > h2 {
+    text-align: center;
+    font-size: 3rem; 
+    color: #C7CFD9; 
+    margin-bottom: 40px;
+    font-weight: 700;
+    font-family: "Questrial", serif; 
+    
+    padding-bottom: 15px; 
+    position: relative; 
+}
+
+/* A LINHA EMBAIXO DO TÍTULO */
+.trimester-section > h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px; 
+    height: 2px;
+    background-color: #AEB5BF; 
+    border-radius: 2px;
+}
+
+
+.trimester-section .atividades {
+    margin-top: 0;
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* CORREÇÃO DO MODAL VAZIO (SEM VÍDEO) */
+.modal-video:empty {
+    display: none;
+}
+
+.modal-video:empty + .modal-texto {
+    flex-basis: 100%;
+    min-width: 100%;
+    max-width: 100%;
+}

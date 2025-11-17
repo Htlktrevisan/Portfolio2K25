@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Humanas.css"> 
+    <link rel="icon" href="imagens/giphy.gif">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <title>Humanas</title>
+</head>
+<body>
+    
+    <div class="barra-superior">
+        <nav>
+            <img class="Titulo-portfolio" src="imagens/Matheus TrevisanR.png" alt="">
+            <ul class="Separacao-botoes">
+                <li>
+                    <div class="Home">
+                        <button class="btnTelaPrincipal nav-button" id="BoteosAcima">Início</button>    
+                    </div>
+                </li>
+                <li>
+                    <div class="Materias">
+                        <button class="btnMaterias nav-button" id="BoteosAcima">Matérias</button>
+                        <ul class="lista-materias">
+                            <li id="HumanasBotao">Humanas</li>
+                            <li id="LinguagensBotao">Linguagens</li>
+                            <li id="MatematicaBotao">Matemática</li>
+                            <li id="NaturezaBotao">Natureza</li>
+                            <li id="IotBotao">Curso Técnico</li>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="baixo">
+        <div class="imagemContainer">
+            <div class="materia">
+                <img class="imagemDeHumanas" src="imagens/undefined - Imgur.gif" class="ImagemGif" alt="">
+            </div>
+            
+            <div class="tituloHumanas">HUMANAS</div>
+            
+            <a href="#trimestre1" class="scroll-arrow" aria-label="Rolar para baixo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+
+            </div>
+    </div>
+
+    <section id="trimestre1" class="trimester-section fade-in-section">
+        <h2>1º trimestre</h2>
+        
+        <div class="atividades">
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/HUMANAS - Semana 1 - Geopolítica.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">França</span>
+                    <button onclick="abrirModal(1)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Arábia saudita.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Arabia Saudita</span>
+                    <button onclick="abrirModal(2)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Alemanha.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Alemanha</span>
+                    <button onclick="abrirModal(3)">Ver mais</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal1" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(1)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/uf0IocbSnaQ?si=xukU2kGsv8QrRb5c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="modal-texto">
+                        <h2>França</h2>
+                        <p>O principal objetivo da atividade foi comparar diferentes realidades entre as nações e aprofundar nosso entendimento sobre as condições geopolíticas de cada uma delas. O seminário, que será apresentado na próxima semana, servirá como um momento de troca de conhecimentos entre os colegas. Na minha opinião, essa sequência de aulas foi muito interessante porque misturou diversão com aprendizado. Os jogos foram uma forma ótima de começar o tema com leveza, e a parte da apresentação nos fez pesquisar de verdade sobre os países, indo além do básico.</p>
+                        <span class="modal-data">10 de Fevereiro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGetg_B_F0/SMtkMhwKSmBSJcuPWq_58A/edit?utm_content=DAGetg_B_F0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank">Acessar projeto</a>
+                            <a href="#">C2 H8 H10 H12</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal2" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(2)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/wqKMfo5HuYI?si=CQ4iw7r4M3Pnkhvk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>     </div>
+                    <div class="modal-texto">
+                        <h2>Arabia Sautida</h2>
+                        <p>Nesta atividade, nos organizamos em grupos para pesquisar e apresentar um trabalho sobre conflitos geopolíticos e suas especificidades no contexto do Mundo Multipolar. Cada grupo ficou responsável por escolher um país e analisar sua história, suas relações estratégicas e os conflitos nos quais está envolvido. Na minha opinião, essa atividade foi muito interessante porque nos fez olhar com mais profundidade para questões que geralmente só ouvimos por cima nas notícias. </p>
+                        <span class="modal-data">23 de Fevereiro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGgYk7CpkA/s63f0rO6fU8iHAEW7SAyhA/edit?utm_content=DAGgYk7CpkA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank">Acessar projeto</a>
+                            <a href="#">C2 H8 H10 H12</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal3" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(3)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/QUoMNQqG05Y?si=ymwTunNBtP8qH4X2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>     </div>
+                    <div class="modal-texto">
+                        <h2>Alemanha</h2>
+                        <p>Nesta atividade, estudamos os conflitos imperialistas do século XIX e as causas que contribuíram para a 1ª Guerra Mundial, analisando os interesses econômicos e políticos das potências europeias durante esse período. Depois, completamos uma tabela com os objetivos imperialistas e as áreas de influência dos principais países europeus. Esse exercício nos ajudou a perceber como a busca por colônias estava ligada diretamente à competição entre as potências e ao surgimento de tensões internacionais.</p>
+                        <span class="modal-data">5 de Abril de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGkQrav-NU/q4Fn71B2SSmBhDwopHjtiA/edit?utm_content=DAGkQrav-NU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank">Acessar projeto</a>
+                            <a href="#">C2 H8 H10 H12</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trimestre2" class="trimester-section fade-in-section">
+        <h2>2º trimestre</h2>
+        
+        <div class="atividades">
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/jornal.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Jornal</span>
+                    <button onclick="abrirModal(4)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Trabalho de Humanas.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Fuga das Galinhas</span>
+                    <button onclick="abrirModal(5)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/República Oligárquica.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">República Oligárquica</span>
+                    <button onclick="abrirModal(6)">Ver mais</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal4" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(4)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        
+                    </div>
+                    <div class="modal-texto">
+                        <h2>Jornal</h2>
+                        <p>Bom dia, pessoal! Nesta atividade, em grupos de até quatro integrantes, vocês vão produzir um Jornal Histórico sobre “O Fim da Grande Guerra” (1918–1919), tomando como base as páginas 7–8 do Capítulo 07 da Geekie One. O objetivo é combinar informação histórica e criatividade jornalística: a produção deve apresentar uma manchete principal impactante que resuma o evento mais importante do período, uma reportagem-lide sobre o armistício (150–250 palavras), pelo menos duas reportagens curtas adicionais (por exemplo: Tratado de Versalhes; impacto social e retorno dos soldados)</p>
+                        <span class="modal-data">10 de Fevereiro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGnmp3q42w/DiczHkmCBN02lN0r24wH1A/view?utm_content=DAGnmp3q42w&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h0c67810f8e" target="_blank">Acessar projeto</a>
+                            <a href="#">C2 H8 H10 H12</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal5" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(5)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/Gh1mgs5ly80?si=9ot6QTlRMtKPtM6g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>   </div>
+                    <div class="modal-texto">
+                        <h2>Fuga das Galinhas</h2>
+                        <p>Bom dia, pessoal! Nesta atividade em duplas ou trios vocês deverão escolher, assistir e analisar um filme que permita refletir sobre regimes totalitários (nazifascismo, stalinismo, fascismo, entre outros). Cada grupo deve registrar o título do filme no documento anexo para evitar repetições. Aproveitem para assistir com calma e fazer anotações — pausar e anotar timestamps ajuda muito.</p>
+                        <span class="modal-data">30 de junho de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGsM13h4Z4/AYh8nvpCco-wkYC1rIv5Pw/view?utm_content=DAGsM13h4Z4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hcce0715b81" target="_blank">Acessar projeto</a>
+                            <a href="#">C2 H8 H10 H12</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal6" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(6)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video"></div>
+                    <div class="modal-texto">
+                        <h2>República Oligárquica</h2>
+                        <p>O trabalho será um dossiê colaborativo: enquanto a maior parte dos grupos pesquisa e escreve os conteúdos, uma equipe de 3 estudantes ficará responsável pelo layout no Canva, padronizando fontes, cores e disposição das informações. Quando o layout estiver pronto, cada grupo deverá inserir seu conteúdo seguindo o modelo visual aprovado para garantir coerência e boa apresentação.</p>
+                        <span class="modal-data">6 de junho de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGplbgQbQ4/nPR8tmwXt2ANMNhu3s9qsw/edit?utm_content=DAGplbgQbQ4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank">Acessar projeto</a>
+                            <a href="#">C2 H8 H10 H12</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trimestre3" class="trimester-section fade-in-section">
+        <h2>3º trimestre</h2>
+        
+        <div class="atividades">
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Trabalho.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Guerra Fria</span>
+                    <button onclick="abrirModal(7)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/maxresdefault.jpg" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Cerco de Leningrado</span>
+                    <button onclick="abrirModal(8)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/eravargas.jpg" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Júri Simulado</span>
+                    <button onclick="abrirModal(9)">Ver mais</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal7" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(7)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/7ZUNI3s2bhc?si=OxWKuywcnDRXqG2o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="modal-texto">
+                        <h2>Guerra Fria</h2>
+                        <p>Nesta atividade, eu e minha dupla tivemos que pesquisar diferentes aspectos da Guerra Fria e transformar tudo em uma apresentação no Canva. O objetivo era entender como esse período da história foi marcado por conflitos indiretos, disputas ideológicas, corrida armamentista e influência política em várias partes do mundo. Para começar, escolhemos dois personagens para representar os lados envolvidos: um dos Estados Unidos e outro da União Soviética. A ideia foi mostrar como cada superpotência tinha valores, objetivos e sistemas totalmente opostos, o que ajudou a explicar a origem das tensões.</p>
+                        <span class="modal-data">22 de Setembro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAG0So0-lRQ/xA4gjzIBV_tN57Rw8S0bCQ/view?utm_content=DAG0So0-lRQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h404c55b659" target="_blank">Acessar projeto</a>
+                            <a href="#">C6 - H39 H40 </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal8" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(8)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                    </div>
+                    <div class="modal-texto">
+                        <h2>Cerco de Leningrado</h2>
+                        <p>Nesta atividade, pesquisei sobre o Cerco de Leningrado, um dos episódios mais trágicos e marcantes da Segunda Guerra Mundial. Ao estudar esse acontecimento, pude compreender melhor o sofrimento da população civil, a estratégia militar e o impacto humano de um conflito tão devastador. O cerco começou em setembro de 1941, quando as forças nazistas alemãs, aliadas aos finlandeses, cercaram completamente a cidade de Leningrado (atual São Petersburgo), na União Soviética</p>
+                        <span class="modal-data">5 de Setembro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://ocercodeleningrado.netlify.app/" target="_blank">Acessar projeto</a>
+                            <a href="#">C4 - H21 H27</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal9" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(9)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video"></div>
+                    <div class="modal-texto">
+                        <h2>Júri Simulado</h2>
+                        <p>O Júri Simulado sobre a Era Vargas tem como objetivo analisar criticamente diferentes aspectos do governo de Getúlio Vargas, dividindo os estudantes em funções específicas. Cada papel tem responsabilidades próprias que contribuem para o andamento do julgamento, no qual Vargas será considerado culpado ou inocente em quatro diferentes rodadas temáticas. O papel de Getúlio Vargas é desempenhado por um aluno que tenha grande familiaridade com o tema.</p>
+                        <span class="modal-data">2 de Outubro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://docs.google.com/document/d/1SkHRtJXnT3cGLsWelYvVdrbwPCeCgjToJfhxEZCOXL8/edit?usp=sharing" target="_blank">Acessar projeto</a>
+                            <a href="#">C2 - H10</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

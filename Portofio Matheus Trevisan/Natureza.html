@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Natureza.css"> <link rel="icon" href="imagens/giphy.gif">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <title>Natureza</title>
+</head>
+<body>
+    
+    <div class="barra-superior">
+        <nav>
+            <img class="Titulo-portfolio" src="imagens/Matheus TrevisanR.png" alt="">
+            <ul class="Separacao-botoes">
+                <li>
+                    <div class="Home">
+                        <button class="btnTelaPrincipal nav-button" id="BoteosAcima">Início</button>    
+                    </div>
+                </li>
+                <li>
+                    <div class="Materias">
+                        <button class="btnMaterias nav-button" id="BoteosAcima">Matérias</button>
+                        <ul class="lista-materias">
+                            <li id="HumanasBotao">Humanas</li>
+                            <li id="LinguagensBotao">Linguagens</li>
+                            <li id="MatematicaBotao">Matemática</li>
+                            <li id="NaturezaBotao">Natureza</li>
+                            <li id="IotBotao">Curso Técnico</li>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="baixo">
+        <div class="imagemContainer">
+            <div class="materia">
+                <img class="imagemDeNatureza" src="imagens/5XGa.gif" class="ImagemGif" alt="">
+            </div>
+            
+            <div class="tituloNatureza">NATUREZA</div>
+            
+            <a href="#trimestre1" class="scroll-arrow" aria-label="Rolar para baixo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+        </div>
+    </div>
+
+    <section id="trimestre1" class="trimester-section fade-in-section">
+        <h2>1º trimestre</h2>
+        
+        <div class="atividades">
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Imagem de natureza.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">POLUIÇÃO DO AR</span>
+                    <button onclick="abrirModal(1)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Trabalho de Natureza.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">PRODUÇÃO DE ETANOL</span>
+                    <button onclick="abrirModal(2)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Trabalho de Natureza2.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">POLUIÇÕES</span>
+                    <button onclick="abrirModal(3)">Ver mais</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="atividades"> <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/White and Pink Simple Mind Map Brainstorm.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Eletrostática</span>
+                    <button onclick="abrirModal(4)">Ver mais</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal1" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(1)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/AD96veb_Qbs?si=1bVTdpnzyeeeiZi7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>     </div>
+                    <div class="modal-texto">
+                        <h2>Poluição do Ar</h2>
+                        <p>O objetivo dessa atividade foi escolher um tipo de poluição e analisar como ela impacta tanto as indústrias brasileiras quanto o meio ambiente. Para isso, tivemos que realizar pesquisas aprofundadas, buscando entender as causas, consequências e possíveis soluções relacionadas ao tema escolhido. Depois de reunir as informações, organizamos tudo em uma apresentação para compartilhar com a turma.</p>
+                        <ul>
+                        </ul>
+                        <span class="modal-data">22 de Fevereiro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGe7FCYlNQ/mR41E1JbQvD5yAskSX485A/view?utm_content=DAGe7FCYlNQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha4fb584372" target="_blank">Acessar projeto</a>
+                            <a href="#">C3 - H15 e H18</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal2" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(2)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/JvVoVfEN1nU?si=RjkitaQpvamjXBGx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>     </div>
+                    <div class="modal-texto">
+                        <h2>PRODUÇÃO DE ETANOL</h2>
+                        <p>O objetivo da atividade era falar sobre os tipos de poluição, e cada grupo podia escolher qual queria apresentar. Eu achei bem legal, porque todo mundo participou e deu pra aprender bastante. Cada grupo explicou o que entendeu sobre o tipo de poluição que escolheu, e foi interessante ver como cada um trouxe informações diferentes. No fim, foi uma atividade bacana, porque deu pra trocar ideias, trabalhar em grupo e entender melhor o assunto.</p>
+                        <span class="modal-data">10 de Março de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGhpFPNVOE/ZydscuYHda639PkFfVrbbw/view?utm_content=DAGhpFPNVOE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=heea7f952e1" target="_blank">Acessar projeto</a>
+                            <a href="#">C2 H7, H9 e H10.</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal3" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(3)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/L7B8jXGjZ-s?si=mrJveIrX4lr-I8Pq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>     </div>
+                    <div class="modal-texto">
+                        <h2>POLUIÇÕES</h2>
+                        <p>O objetivo da aula era falar sobre os tipos de poluição e como isso afeta o meio ambiente e a rotina dos seres humanos. Na atividade, tinham algumas imagens, e cada grupo precisava escolher uma e comentar sobre qual era o tipo de poluição mostrado e como isso impacta o meio ambiente. Eu achei bem legal, porque cada grupo tinha que dar sua opinião sobre o tema e explicar com as próprias palavras.</p>
+                        <span class="modal-data">10 de fevereiro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGeuiTflPs/Uh62iKGISMrd6hRgzq-IYw/view?utm_content=DAGeuiTflPs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf95d2bb258" target="_blank">Acessar projeto</a>
+                            <a href="#">C1 - H1, H2 e H4</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="modal4" class="modal"> <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(4)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/7U9G1QvLHx4?si=DQ3yJY7vY1A5mqMQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>   </div>
+                    <div class="modal-texto">
+                        <h2>Eletrostática</h2>
+                        <p>Nesta semana, demos início ao estudo de conceitos fundamentais da elétrica, com foco especial na revisão da eletrostática, conteúdo que já havia sido trabalhado no ano anterior. A proposta da aula foi aprofundar a compreensão sobre os fenômenos elétricos e preparar o terreno para novos temas, seguindo as habilidades H29, H30 e H31.Além disso, também começamos a compreender melhor o funcionamento da corrente elétrica.</p>
+                        <span class="modal-data">10 de Abril de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGkKR1hjAo/jQmbnNQHZOwJCR9nXgZgIw/edit" target="_blank">Acessar projeto</a>
+                            <a href="#">H29, H30 e H31.</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trimestre2" class="trimester-section fade-in-section">
+        <h2>2º trimestre</h2>
+        
+        <div class="atividades">
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Imunização.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">SISTEMA IMUNOLÓGICO E VACINAS</span>
+                    <button onclick="abrirModal(5)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/eletroquimica.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Eletroquímica </span>
+                    <button onclick="abrirModal(6)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Linha do tempo.png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Introdução ao Eletromagnetismo</span>
+                    <button onclick="abrirModal(7)">Ver mais</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal5" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(5)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/co6guj_OKok?si=oFDSkNOjihirjfN5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>     </div>
+                    <div class="modal-texto">
+                        <h2>SISTEMA IMUNOLÓGICO E VACINAS</h2>
+                        <p>Na aula desta semana, estudamos o funcionamento do sistema imunológico humano, compreendendo seus principais componentes e mecanismos de defesa contra agentes infecciosos. Exploramos os dois tipos de imunidade – inata e adaptativa – e entendemos como o corpo reconhece, combate e cria memória contra invasores como vírus e bactérias. Também diferenciamos a imunização ativa (vacinas) da passiva (soros), destacando suas aplicações, tempo de ação e eficácia.</p>
+                        <ul>
+                        </ul>
+                        <span class="modal-data">26 de junho de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGrd0-sIPQ/2cz3KgISmPqScjb01ZoTXw/view?utm_content=DAGrd0-sIPQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6c402327bd" target="_blank">Acessar projeto</a>
+                            <a href="#">C4 - H23</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal6" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(6)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="315" height="560" src="https://www.youtube.com/embed/3Wj9Bsc1yGw?si=gy-oG_KGcx5N0hMK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="modal-texto">
+                        <h2>Eletroquímica </h2>
+                        <p>Promover aprendizagem ativa, interdisciplinar e integrada entre Física e Química por meio da criação de um glossário técnico ilustrado e matemático com os principais conceitos de eletroquímica e eletricidade, destacando definições, aplicações cotidianas, fórmulas relevantes e ilustrações explicativas.</p>
+                        <span class="modal-data">30 de junho de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGsAsmklIA/po-zL6cVc_BbAn7tg2jRYQ/view?utm_content=DAGsAsmklIA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h5c22d8d136" target="_blank">Acessar projeto</a>
+                            <a href="#">C2  H6 , H7  e H9 .</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal7" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(7)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/sqYV5xciu3A?si=mmx2DJkRLUzEko9R" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>   </div>
+                    <div class="modal-texto">
+                        <h2>Introdução ao Eletromagnetismo</h2>
+                        <p>Nesta semana estudaremos eletromagnetismo e seus principais fenômenos, com foco no comportamento dos ímãs e suas características gerais. Essa sequência atende à Competência 06, Habilidade 36. A aula está organizada em quatro momentos. No Momento 1 faremos a acolhida e a chamada, alinhando os objetivos do encontro. No Momento 2 apresentaremos os conceitos essenciais: polos magnéticos, linhas de campo, materiais ferromagnéticos, paramagnéticos e diamagnéticos, solenoide, regra da mão direita e noções de indução eletromagnética; lembrem-se de registrar no caderno tudo o que for solicitado, pois a professora fará o visto</p>
+                        <span class="modal-data">15 de julho de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGeuiTflPs/Uh62iKGISMrd6hRgzq-IYw/view?utm_content=DAGeuiTflPs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf95d2bb258" target="_blank">Acessar projeto</a>
+                            <a href="#">C1 - H1, H2 e H4</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trimestre3" class="trimester-section fade-in-section">
+        <h2>3º trimestre</h2>
+        
+        <div class="atividades">
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Chuveiro elétrico .png" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Chuveiro Elétrico </span>
+                    <button onclick="abrirModal(8)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/meu.jpg" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">RELATÓRIO SOBRE DESTILAÇÃO ÓLEOS  </span>
+                    <button onclick="abrirModal(9)">Ver mais</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="ImagensDaAtividade" src="imagens/Transforme-sonhos-em-realidade-apoie-nossos-experimentos-5.jpg" alt="Natureza">
+                <div class="info-borda">
+                    <span class="data">Introdução a Química Orgânica</span>
+                    <button onclick="abrirModal(10)">Ver mais</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal8" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(8)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/sTMxWFsBYoA?si=T-itR1xAMLWSGDNa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>   </div>
+                    <div class="modal-texto">
+                        <h2>Chuveiro Elétrico</h2>
+                        <p>Nesta atividade, eu e meu grupo precisamos escolher um aparelho que utiliza energia e faz parte do nosso dia a dia. Depois disso, devemos montar uma apresentação com três slides, mostrando três momentos importantes: como era a vida antes da invenção desse objeto, como usamos ele hoje e como imaginamos que ele pode evoluir no futuro.
+                        No primeiro slide, eu vou explicar, com textos e imagens, como era a vida das pessoas antes da existência desse aparelho.</p>
+                        <ul>
+                        </ul>
+                        <span class="modal-data">23 de setembro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://www.canva.com/design/DAGzzDKU4sY/Nhq56NRgaoetkrpvLydJlQ/view?utm_content=DAGzzDKU4sY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6fcb063c7b" target="_blank">Acessar projeto</a>
+                            <a href="#">C5 - H24, H25</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal9" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(9)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/6wbNJABEUyY?si=9KtHgxV24iATEdQu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>     </div>
+                    <div class="modal-texto">
+                        <h2>RELATÓRIO SOBRE DESTILAÇÃO ÓLEOS ESSENCIAIS </h2>
+                        <p>Neste vídeo-relatório, apresento o processo de destilação utilizado para extrair óleos essenciais de plantas. O objetivo foi compreender, na prática, como ocorre a separação de substâncias baseada na diferença de pontos de ebulição, além de observar como esse método é aplicado tanto na indústria quanto na área de pesquisas científicas.</p>
+                        <span class="modal-data">12 de novembro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://youtu.be/6wbNJABEUyY?si=t1I8Udm6ki7owolE" target="_blank">Acessar projeto</a>
+                            <a href="#">H26, H27</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal10" class="modal">
+            <div class="modal-content">
+                <span class="fechar" onclick="fecharModal(10)">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-video"> <div class="padlet-embed" style="width:100%;max-width:480px;height:320px; border:1px solid rgba(0,0,0,0.1);border-radius:2px;box-sizing:border-box;overflow:hidden;position:relative;"><p style="padding:0;margin:0;width:100%;height:100%"><iframe src="https://padlet.com/embed/uey7nsvc5mrg9ucp?play=1" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write;clipboard-read" style="width:100%;height:100%;display:block;padding:0;margin:0" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></p></div>
+                    </div>
+                    <div class="modal-texto">
+                        <h2>Introdução a Química Orgânica</h2>
+                        <p>Para esta atividade, eu fiquei responsável por pesquisar o método de Destilação por Arraste a Vapor, muito utilizado na extração de óleos essenciais. Durante o estudo, procurei compreender não apenas o funcionamento do método, mas também o princípio físico-químico por trás dele e suas aplicações reais na indústria. Aprendi que a destilação por arraste a vapor é um processo de separação baseado na volatilidade das substâncias.</p>
+                        <span class="modal-data">14 de outubro de 2025</span>
+                        <div class="modal-botoes">
+                            <a href="https://padlet.com/romuelsilva/trabalhos-3b-uey7nsvc5mrg9ucp" target="_blank">Acessar projeto</a>
+                            <a href="#">H26, H27, H28</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <script src="script.js"></script> </body>
+</html>
